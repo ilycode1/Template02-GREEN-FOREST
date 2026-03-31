@@ -1,0 +1,170 @@
+{
+  "file_name": "school-profile-prompt-css.json",
+  "description": "Prompt untuk generate styling CSS website company profile sekolah",
+  "color_scheme": {
+    "primary": "#1b5e3b",
+    "secondary": "#2d8653",
+    "accent": "#c8a84b",
+    "background": "#ffffff",
+    "surface": "#f0f7f2",
+    "text": "#1a2e22",
+    "text_muted": "#4a6b55"
+  },
+  "typography": {
+    "heading_font": "'Playfair Display', serif",
+    "body_font": "'Lato', sans-serif",
+    "heading_weights": [
+      400,
+      600,
+      700
+    ],
+    "body_weights": [
+      400,
+      700
+    ]
+  },
+  "design_principles": {
+    "sleek": "Spacing generous, elemen tidak saling berdesakan",
+    "clean": "Maksimal 3 warna utama sesuai tema",
+    "specific": "Terasa dibuat khusus untuk sekolah Indonesia",
+    "alternating_bg": "Section bergantian background --color-bg dan --color-surface"
+  },
+  "micro_interactions": [
+    {
+      "element": "Semua tombol",
+      "hover": "scale(1.03) + shadow",
+      "active": "scale(0.97)"
+    },
+    {
+      "element": "Card",
+      "hover": "translateY(-6px) + shadow lebih dalam"
+    },
+    {
+      "element": "Link navbar",
+      "hover": "Underline slide dari kiri"
+    },
+    {
+      "element": "Ikon social media",
+      "hover": "rotate(10deg) + color change"
+    },
+    {
+      "element": "Input form",
+      "focus": "Border glow warna --color-secondary"
+    }
+  ],
+  "scroll_animations": {
+    "trigger": "Intersection Observer",
+    "threshold": 0.15,
+    "root_margin": "0px",
+    "once": true,
+    "effects": [
+      {
+        "target": "Semua section",
+        "animation": "fade-in + translateY(30px → 0)",
+        "css_class": "animate-fade-up"
+      },
+      {
+        "target": "Cards",
+        "animation": "Staggered entrance",
+        "delay": "100ms per card",
+        "css_class": "animate-stagger"
+      },
+      {
+        "target": "Progress bars / decorative lines",
+        "animation": "Grow width 0 → 100%",
+        "css_class": "animate-grow"
+      }
+    ]
+  },
+  "3d_effects": [
+    {
+      "name": "CARD 3D TILT",
+      "target": [
+        "card guru",
+        "card program unggulan",
+        "card berita"
+      ],
+      "technique": "CSS perspective + rotateX/rotateY via JS mousemove",
+      "css_base": ".card-3d { transform-style: preserve-3d; perspective: 1000px; }",
+      "js_logic": "Hitung mouse offset → terapkan rotateX dan rotateY max ±8deg"
+    },
+    {
+      "name": "FLOATING ELEMENTS",
+      "target": "Hero section (elemen dekoratif mengambang)",
+      "technique": "CSS @keyframes dengan translateY dan rotate infinite",
+      "details": "Lingkaran kecil, dot pattern, shape geometris yang melayang naik-turun dengan durasi berbeda-beda (3s, 5s, 7s)"
+    },
+    {
+      "name": "LAYERED DEPTH HERO",
+      "target": "Hero section",
+      "technique": "Beberapa div absolut dengan z-index berbeda, bergerak parallax saat mouse move",
+      "layers": [
+        "Background foto",
+        "Overlay",
+        "Shape dekoratif",
+        "Teks"
+      ],
+      "movement": "Layer belakang bergerak lambat, depan lebih cepat"
+    },
+    {
+      "name": "FLIP CARD",
+      "target": "Kartu profil guru",
+      "technique": "CSS transform rotateY(180deg) pada hover",
+      "front": "Foto + nama",
+      "back": "Mapel + quote singkat",
+      "transition": "transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1)"
+    },
+    {
+      "name": "GLASSMORPHISM CARD",
+      "target": [
+        "Card statistik",
+        "Card testimoni",
+        "Navbar saat scroll"
+      ],
+      "technique": "background rgba(255,255,255,0.15) + backdrop-filter blur(12px) + border 1px solid rgba(255,255,255,0.2)",
+      "fallback": "Solid color jika backdrop-filter tidak support"
+    },
+    {
+      "name": "SMOOTH 3D WAVE DIVIDER",
+      "target": "Antara hero dan section berikutnya",
+      "technique": "SVG path dengan fill warna --color-surface",
+      "details": "Minimal 2 wave layer dengan opacity berbeda untuk depth"
+    }
+  ],
+  "responsive_breakpoints": {
+    "mobile_first": true,
+    "tablet": "768px",
+    "desktop": "1024px"
+  },
+  "component_specific": {
+    "navbar": {
+      "sticky": true,
+      "backdrop_blur": "Saat scroll",
+      "mobile_menu": "Hamburger animasi ☰ → ✕"
+    },
+    "hero_slider": {
+      "slides": 3,
+      "autoplay": "4 detik",
+      "controls": [
+        "Prev/next buttons",
+        "Dot indicators"
+      ]
+    },
+    "teacher_cards": {
+      "min_count": 8,
+      "effect": "Flip card atau slide-up info on hover"
+    },
+    "gallery": {
+      "min_photos": 9,
+      "layout": "Masonry atau grid seragam",
+      "lightbox": "Pure JS"
+    },
+    "testimonials": {
+      "type": "Auto-sliding carousel",
+      "controls": [
+        "Dot indicator",
+        "Pause on hover"
+      ]
+    }
+  }
+}

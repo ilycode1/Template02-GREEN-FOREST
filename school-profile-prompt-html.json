@@ -1,0 +1,217 @@
+{
+  "file_name": "school-profile-prompt-html.json",
+  "description": "Prompt untuk generate struktur HTML website company profile sekolah",
+  "project_context": {
+    "product": "SaaS Website Company Profile Sekolah - Tier Entry Level",
+    "brand": "[NAMA BRAND] by ilycode softwarelabs",
+    "model": "Static HTML/CSS/JS tanpa CMS",
+    "requirement": "Bisa langsung dibuka di browser tanpa server"
+  },
+  "target_users": {
+    "visitors": [
+      "Orang tua murid",
+      "Calon peserta didik baru",
+      "Masyarakat umum"
+    ],
+    "operator": "Admin/TU sekolah (non-technical)",
+    "levels": [
+      "SD",
+      "SMP",
+      "SMA",
+      "SMK",
+      "Madrasah"
+    ]
+  },
+  "theme": {
+    "id": "02",
+    "name": "FOREST GREEN",
+    "suitable_for": [
+      "Madrasah",
+      "MI",
+      "MTs",
+      "MA",
+      "Sekolah Islam"
+    ],
+    "character": "Natural, tenang, Islami, pertumbuhan",
+    "layout": "Centered hero fullscreen, section bergantian putih-hijau muda"
+  },
+  "external_resources": {
+    "fonts": {
+      "google_fonts": [
+        "Playfair+Display:wght@400;600;700",
+        "Lato:wght@400;700"
+      ],
+      "font_heading": "'Playfair Display', serif",
+      "font_body": "'Lato', sans-serif"
+    },
+    "icons": "Font Awesome 6 CDN",
+    "images": "https://placehold.co dengan ukuran realistis"
+  },
+  "sections": [
+    {
+      "id": "navbar",
+      "name": "NAVBAR",
+      "elements": [
+        "Logo + nama sekolah di kiri",
+        "Menu navigasi sticky dengan backdrop blur saat scroll",
+        "Hamburger menu animasi (☰ → ✕) untuk mobile",
+        "Active state menu saat section masuk viewport"
+      ]
+    },
+    {
+      "id": "hero",
+      "name": "HERO SECTION",
+      "elements": [
+        "Image slider otomatis (3 slide, auto-play 4 detik)",
+        "Tombol prev/next + dot indicator",
+        "Nama sekolah + tagline dengan animasi teks fade-in",
+        "2 tombol CTA: primer (Hubungi Kami) + sekunder (Lihat Profil)",
+        "Kenomorphic wave divider di bagian bawah hero"
+      ]
+    },
+    {
+      "id": "about",
+      "name": "TENTANG KAMI",
+      "elements": [
+        "Sejarah singkat sekolah (paragraf)",
+        "Visi & Misi dalam 2 card terpisah dengan ikon",
+        "Sambutan Kepala Sekolah: foto + nama + jabatan + kutipan singkat",
+        "Quote block dengan border accent"
+      ]
+    },
+    {
+      "id": "stats",
+      "name": "STATISTIK SEKOLAH",
+      "elements": [
+        "4 counter animasi saat masuk viewport: jumlah siswa, jumlah guru, jumlah ekskul, tahun berdiri",
+        "Badge akreditasi dengan ikon bintang"
+      ]
+    },
+    {
+      "id": "facilities",
+      "name": "KEUNGGULAN & FASILITAS",
+      "elements": [
+        "4 card program unggulan dengan ikon Font Awesome",
+        "Grid foto fasilitas (lab, perpustakaan, lapangan, aula) dengan hover zoom effect"
+      ]
+    },
+    {
+      "id": "organization",
+      "name": "STRUKTUR ORGANISASI",
+      "elements": [
+        "Bagan visual hierarki: Kepala Sekolah → Wakil → Koordinator",
+        "Nama + jabatan tiap node",
+        "Connector line antar level"
+      ]
+    },
+    {
+      "id": "teachers",
+      "name": "PROFIL GURU",
+      "elements": [
+        "Grid kartu guru: foto, nama, mata pelajaran",
+        "Minimal 8 placeholder guru",
+        "Hover card flip atau hover slide-up info"
+      ]
+    },
+    {
+      "id": "student_affairs",
+      "name": "KESISWAAN",
+      "elements": [
+        "Tab filter kategori: Ekstrakulikuler / Prestasi / Kegiatan",
+        "Grid postingan yang berubah sesuai tab aktif",
+        "Animasi fade saat ganti tab"
+      ]
+    },
+    {
+      "id": "achievements",
+      "name": "PRESTASI SEKOLAH",
+      "elements": [
+        "Timeline horizontal atau grid badge prestasi",
+        "Tahun + nama prestasi + tingkat (kota/provinsi/nasional)",
+        "Ikon trofi Font Awesome dengan warna emas/perak/perunggu"
+      ]
+    },
+    {
+      "id": "news",
+      "name": "PENGUMUMAN & BERITA",
+      "elements": [
+        "3 card berita: thumbnail, judul, tanggal, excerpt",
+        "List pengumuman penting dengan badge 'Baru'",
+        "Tabel/list kalender akademik"
+      ]
+    },
+    {
+      "id": "gallery",
+      "name": "GALERI",
+      "elements": [
+        "Masonry grid atau grid seragam foto kegiatan (9+ foto)",
+        "Lightbox pure JS saat foto diklik",
+        "Overlay judul foto saat hover"
+      ]
+    },
+    {
+      "id": "testimonials",
+      "name": "TESTIMONI & ALUMNI",
+      "elements": [
+        "Auto-sliding carousel kutipan",
+        "Foto + nama + keterangan (ortu/alumni tahun berapa)",
+        "Dot indicator + pause on hover"
+      ]
+    },
+    {
+      "id": "location",
+      "name": "LOKASI",
+      "elements": [
+        "Embed Google Maps (iframe responsif)",
+        "Alamat lengkap + jam operasional dalam card"
+      ]
+    },
+    {
+      "id": "contact",
+      "name": "KONTAK & SOCIAL MEDIA",
+      "elements": [
+        "Tombol WhatsApp dengan pesan otomatis (wa.me link)",
+        "Email + telepon dengan ikon",
+        "Ikon social media: Instagram, Facebook, YouTube, TikTok",
+        "Form buku tamu: nama, email, pesan → action mailto"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "FOOTER",
+      "elements": [
+        "Info singkat + logo sekolah",
+        "Quick links navigasi",
+        "Ikon social media",
+        "Copyright + '[NAMA BRAND] by ilycode softwarelabs'"
+      ]
+    }
+  ],
+  "placeholder_content": {
+    "school_name": "SMA Nusantara Bangsa",
+    "tagline": "Membentuk Generasi Cerdas, Berkarakter, dan Berdaya Saing",
+    "address": "Jl. Pendidikan No. 17, Depok, Jawa Barat 16412",
+    "phone": "(021) 1234-5678",
+    "whatsapp": "6281234567890",
+    "email": "info@smanusantarabangsa.sch.id",
+    "principal": "Drs. Ahmad Fauzi, M.Pd.",
+    "founded_year": 1985,
+    "accreditation": "A (Unggul)",
+    "student_count": 1240,
+    "teacher_count": 68,
+    "extracurricular_count": 24
+  },
+  "technical_rules": {
+    "allowed": [
+      "Murni HTML, CSS, JavaScript vanilla",
+      "Google Fonts + Font Awesome 6 CDN",
+      "Semua gambar dari https://placehold.co",
+      "CSS di dalam <style>, JS di dalam <script> bagian bawah",
+      "Responsive: mobile-first, breakpoint 768px dan 1024px"
+    ],
+    "forbidden": [
+      "React, Vue, Angular, Tailwind, Bootstrap, jQuery",
+      "Library animasi eksternal (GSAP, AOS, Animate.css)"
+    ]
+  }
+}

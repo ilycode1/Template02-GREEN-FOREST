@@ -1,0 +1,379 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "type": "school_company_profile_template",
+    "brand": "[NAMA BRAND]",
+    "author": "ilycode softwarelabs",
+    "model": "SaaS Subscription (Entry Level - Static HTML)"
+  },
+  "context": {
+    "product_type": "School Company Profile Website Template",
+    "target_users": {
+      "visitors": [
+        "Parents",
+        "Prospective students",
+        "General public"
+      ],
+      "operators": "School admin/staff (non-technical)",
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK",
+        "Madrasah"
+      ]
+    },
+    "technical_requirements": {
+      "stack": [
+        "HTML",
+        "CSS (Vanilla)",
+        "JavaScript (Vanilla)"
+      ],
+      "allowed_external": [
+        "Google Fonts",
+        "Font Awesome 6 CDN"
+      ],
+      "forbidden": [
+        "React",
+        "Vue",
+        "Angular",
+        "Tailwind",
+        "Bootstrap",
+        "jQuery",
+        "GSAP",
+        "AOS",
+        "Animate.css"
+      ],
+      "images_source": "https://placehold.co",
+      "deployment": "Static file (no server required)"
+    }
+  },
+  "theme": {
+    "id": "01",
+    "name": "ROYAL BLUE",
+    "suitable_for": [
+      "SMA",
+      "SMP Negeri",
+      "General Schools"
+    ],
+    "character": [
+      "Professional",
+      "Trustworthy",
+      "Authoritative"
+    ],
+    "layout": "Split hero (text left, image right), rounded cards",
+    "css_variables": {
+      "--color-primary": "#1a3c6e",
+      "--color-secondary": "#2e6db4",
+      "--color-accent": "#f5a623",
+      "--color-bg": "#ffffff",
+      "--color-surface": "#f0f4fa",
+      "--color-text": "#1c2a3a",
+      "--color-text-muted": "#5a6a7e",
+      "--font-heading": "'Poppins', sans-serif",
+      "--font-body": "'Inter', sans-serif",
+      "--border-radius": "12px",
+      "--shadow": "0 4px 24px rgba(26,60,110,0.08)"
+    },
+    "fonts_import": "@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap');"
+  },
+  "sections": [
+    {
+      "id": "navbar",
+      "name": "Navigation Bar",
+      "components": [
+        "Logo + school name (left)",
+        "Sticky menu with backdrop blur on scroll",
+        "Animated hamburger menu (☰ → ✕)",
+        "Active state based on viewport section"
+      ]
+    },
+    {
+      "id": "hero",
+      "name": "Hero Section",
+      "components": [
+        "Auto image slider (3 slides, 4s interval)",
+        "Prev/next buttons + dot indicators",
+        "School name + tagline with fade-in animation",
+        "2 CTA buttons: Primary (Contact Us) + Secondary (View Profile)",
+        "Kenomorphic wave divider at bottom"
+      ],
+      "effects": [
+        "layered_depth",
+        "floating_elements"
+      ]
+    },
+    {
+      "id": "about",
+      "name": "Tentang Kami (About Us)",
+      "components": [
+        "Brief school history (paragraph)",
+        "Vision & Mission in 2 separate cards with icons",
+        "Principal greeting: photo + name + position + quote",
+        "Quote block with accent border"
+      ]
+    },
+    {
+      "id": "stats",
+      "name": "Statistik Sekolah (School Statistics)",
+      "components": [
+        "4 animated counters: students, teachers, extracurriculars, founding year",
+        "Accreditation badge with star icon"
+      ],
+      "effects": [
+        "counter_animation",
+        "glassmorphism"
+      ],
+      "animation_trigger": "Intersection Observer, threshold 0.15"
+    },
+    {
+      "id": "facilities",
+      "name": "Keunggulan & Fasilitas",
+      "components": [
+        "4 program cards with Font Awesome icons",
+        "Facility photo grid (lab, library, field, hall) with hover zoom"
+      ],
+      "effects": [
+        "card_3d_tilt"
+      ]
+    },
+    {
+      "id": "organization",
+      "name": "Struktur Organisasi",
+      "components": [
+        "Visual hierarchy chart: Principal → Vice Principal → Coordinators",
+        "Name + position for each node",
+        "Connector lines between levels"
+      ]
+    },
+    {
+      "id": "teachers",
+      "name": "Profil Guru (Teacher Profiles)",
+      "components": [
+        "Grid of teacher cards: photo, name, subject",
+        "Minimum 8 placeholder teachers"
+      ],
+      "effects": [
+        "flip_card"
+      ],
+      "flip_card_content": {
+        "front": "Photo + Name",
+        "back": "Subject + Short quote"
+      }
+    },
+    {
+      "id": "student_affairs",
+      "name": "Kesiswaan",
+      "components": [
+        "Tab filter: Extracurricular / Achievements / Activities",
+        "Grid posts changing based on active tab",
+        "Fade animation on tab switch"
+      ]
+    },
+    {
+      "id": "achievements",
+      "name": "Prestasi Sekolah",
+      "components": [
+        "Horizontal timeline or achievement badge grid",
+        "Year + achievement name + level (city/province/national)",
+        "Trophy icons (gold/silver/bronze)"
+      ]
+    },
+    {
+      "id": "news",
+      "name": "Pengumuman & Berita",
+      "components": [
+        "3 news cards: thumbnail, title, date, excerpt",
+        "Important announcements list with 'New' badge",
+        "Academic calendar table/list"
+      ]
+    },
+    {
+      "id": "gallery",
+      "name": "Galeri",
+      "components": [
+        "Masonry or uniform grid (9+ activity photos)",
+        "Pure JS lightbox on click",
+        "Title overlay on hover"
+      ]
+    },
+    {
+      "id": "testimonials",
+      "name": "Testimoni & Alumni",
+      "components": [
+        "Auto-sliding quote carousel",
+        "Photo + name + description (parent/alumni year)",
+        "Dot indicator + pause on hover"
+      ],
+      "effects": [
+        "glassmorphism"
+      ]
+    },
+    {
+      "id": "location",
+      "name": "Lokasi",
+      "components": [
+        "Embedded Google Maps (responsive iframe)",
+        "Full address + operating hours in card"
+      ]
+    },
+    {
+      "id": "contact",
+      "name": "Kontak & Social Media",
+      "components": [
+        "WhatsApp button with auto message (wa.me link)",
+        "Email + phone with icons",
+        "Social icons: Instagram, Facebook, YouTube, TikTok",
+        "Guest book form: name, email, message → mailto action"
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "Footer",
+      "components": [
+        "Brief info + school logo",
+        "Quick navigation links",
+        "Social media icons",
+        "Copyright + '[NAMA BRAND] by ilycode softwarelabs'"
+      ]
+    }
+  ],
+  "design_standards": {
+    "principles": [
+      "Sleek",
+      "Clean",
+      "Non-generic (Indonesian school feel)"
+    ],
+    "max_colors": 3,
+    "background_alternation": [
+      "--color-bg",
+      "--color-surface"
+    ],
+    "responsive_breakpoints": [
+      "768px",
+      "1024px"
+    ],
+    "approach": "Mobile-first"
+  },
+  "micro_interactions": {
+    "buttons": {
+      "hover": "scale(1.03) + shadow",
+      "active": "scale(0.97)"
+    },
+    "cards": {
+      "hover": "translateY(-6px) + deeper shadow"
+    },
+    "nav_links": {
+      "hover": "Underline slide from left"
+    },
+    "social_icons": {
+      "hover": "rotate(10deg) + color change"
+    },
+    "form_inputs": {
+      "focus": "Border glow --color-secondary"
+    }
+  },
+  "scroll_animations": {
+    "trigger": "Intersection Observer",
+    "threshold": 0.15,
+    "repeat": false,
+    "effects": [
+      "Section fade-in + translateY(30px → 0)",
+      "Counter: number count up from 0 with easing",
+      "Staggered card entrance: 100ms delay per card",
+      "Decorative lines: grow from width 0"
+    ]
+  },
+  "effects_3d": {
+    "card_3d_tilt": {
+      "apply_to": [
+        "teacher cards",
+        "program cards",
+        "news cards"
+      ],
+      "technique": "CSS perspective + rotateX/rotateY via JS mousemove",
+      "max_rotation": "±8deg"
+    },
+    "floating_elements": {
+      "apply_to": [
+        "hero section"
+      ],
+      "technique": "CSS @keyframes with translateY and rotate infinite",
+      "elements": [
+        "Small circles",
+        "Dot patterns",
+        "Geometric shapes"
+      ],
+      "durations": [
+        "3s",
+        "5s",
+        "7s"
+      ]
+    },
+    "layered_depth_hero": {
+      "apply_to": [
+        "hero section"
+      ],
+      "technique": "Multiple absolute divs with different z-index, parallax on mousemove",
+      "layers": [
+        "Background photo",
+        "Overlay",
+        "Decorative shapes",
+        "Text"
+      ],
+      "movement": "Back layers slow, front layers fast"
+    },
+    "flip_card": {
+      "apply_to": [
+        "teacher profile cards"
+      ],
+      "technique": "CSS transform rotateY(180deg) on hover",
+      "transition": "transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1)"
+    },
+    "glassmorphism": {
+      "apply_to": [
+        "stat cards",
+        "testimonial cards",
+        "navbar on scroll"
+      ],
+      "technique": "rgba(255,255,255,0.15) + backdrop-filter blur(12px) + border",
+      "fallback": "Solid color if backdrop-filter not supported"
+    },
+    "wave_divider": {
+      "apply_to": [
+        "between hero and next section"
+      ],
+      "technique": "SVG path with fill --color-surface",
+      "layers": "Minimum 2 wave layers with different opacity for depth"
+    }
+  },
+  "content_placeholder": {
+    "school_name": "SMA Nusantara Bangsa",
+    "tagline": "Membentuk Generasi Cerdas, Berkarakter, dan Berdaya Saing",
+    "address": "Jl. Pendidikan No. 17, Depok, Jawa Barat 16412",
+    "phone": "(021) 1234-5678",
+    "whatsapp": "6281234567890",
+    "email": "info@smanusantarabangsa.sch.id",
+    "principal": "Drs. Ahmad Fauzi, M.Pd.",
+    "founded_year": 1985,
+    "accreditation": "A (Unggul)",
+    "total_students": 1240,
+    "total_teachers": 68,
+    "total_extracurriculars": 24
+  },
+  "output_requirements": {
+    "format": "Single HTML file",
+    "sections_complete": true,
+    "animations_working": true,
+    "no_external_libraries": true,
+    "console_errors": 0,
+    "ready_for": "Direct client demo"
+  },
+  "deliverables": [
+    "Complete single HTML file",
+    "All sections with realistic placeholder content",
+    "All animations and 3D effects working without external libraries",
+    "Professional and sleek appearance for screenshots",
+    "Ready for direct school client demo"
+  ]
+}
