@@ -1545,6 +1545,22 @@
 
       .news-card__img img { height: 180px; }
 
+      /* Hero arrows turun ke bawah — tidak menimpa tagline di mobile */
+      .hero__prev,
+      .hero__next {
+        top: auto;
+        bottom: 26px;
+        transform: none;
+        width: 36px;
+        height: 36px;
+        font-size: .8rem;
+      }
+      .hero__prev:hover,
+      .hero__next:hover { transform: scale(1.1); }
+      .hero__prev { left: 20px; }
+      .hero__next { right: 20px; }
+      .hero__dots  { bottom: 30px; }
+
       .lightbox__prev { left: 6px; top: auto; bottom: 70px; transform: none; }
       .lightbox__next { right: 6px; top: auto; bottom: 70px; transform: none; }
       .lightbox__close { top: -44px; }
