@@ -1541,6 +1541,76 @@
       .navbar__link::after { display: none; }
       .navbar__link:hover { background: rgba(255,255,255,.1); }
 
+      /* ── FIX 1: Stats cards — simetris, padding lebih compact ── */
+      .stats__grid {
+        gap: 12px;
+      }
+      .stats__item {
+        padding: 20px 12px;
+      }
+      .stats__icon {
+        font-size: 1.6rem;
+        margin-bottom: 8px;
+      }
+      .stats__number {
+        font-size: 1.8rem;
+      }
+      .stats__label {
+        font-size: .75rem;
+      }
+      .stats__accreditation {
+        padding: 16px;
+      }
+
+      /* ── FIX 2: Teacher cards — lebih kotak di mobile ────────── */
+      .teachers__grid {
+        gap: 12px;
+      }
+      .teacher-card {
+        height: 210px;
+      }
+      .teacher-card__photo {
+        height: 140px;
+      }
+      .teacher-card__info {
+        padding: 10px 12px;
+      }
+      .teacher-card__info h4 {
+        font-size: .78rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .teacher-card__info p {
+        font-size: .72rem;
+      }
+      .teacher-card__back-body {
+        padding: 14px 10px;
+      }
+      .teacher-card__avatar {
+        width: 42px; height: 42px;
+        font-size: 1.2rem;
+        margin-bottom: 8px;
+      }
+      .teacher-card__back-body h4 {
+        font-size: .82rem;
+        margin-bottom: 5px;
+      }
+      .teacher-card__subject {
+        font-size: .7rem;
+        padding: 2px 8px;
+        margin-bottom: 5px;
+      }
+      .teacher-card__back-body p {
+        font-size: .72rem;
+        margin-bottom: 2px;
+      }
+      .teacher-card__email {
+        width: 30px; height: 30px;
+        font-size: .8rem;
+        margin-top: 8px;
+      }
+
       .achievement-item { grid-template-columns: 54px 40px 1fr; gap: 10px; padding: 16px; }
 
       .news-card__img img { height: 180px; }
